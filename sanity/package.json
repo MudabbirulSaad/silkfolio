@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "",
   "main": "package.json",
-  "author": "Mudabbirul Islam <mudabbirulsaad@gmail.com>",
+  "author": "Mudabbirul Saad",
   "license": "UNLICENSED",
   "scripts": {
     "start": "sanity start",
